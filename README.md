@@ -16,7 +16,8 @@
 
 ml systems and optimizations :)
 
-- **Now** · AI @ [Rimo](https://rimo.app), Tokyo 🇯🇵. I build the production search stack serving 1M+ users, plus `rimo-cli` and the Rimo MCP server, and I work on our in-house inference.
+- **Now** · MLE @ [Cars24](https://labs.cars24.com). Building production Eval Systems.
+- Prev. AI @ [Rimo](https://rimo.app), Tokyo 🇯🇵. I build the production search stack serving 1M+ users, plus `rimo-cli` and the Rimo MCP server, and I work on our in-house inference.
 - **Building** · [vithos.in](https://vithos.in), consumer health records. On the Play Store soon.
 
 ---
@@ -25,7 +26,7 @@ ml systems and optimizations :)
 
 A few small open source contributions along the way.
 
-- **NVIDIA Megatron-LM** · [#6586](https://github.com/NVIDIA/Megatron-LM/pull/6586) and [#5999](https://github.com/NVIDIA/Megatron-LM/pull/5999): Fixed two issues: rotary base and RoPE scaling args were parsed but never passed to the VLM path, and both `TEActivationOp` ReGLU and ReLU branches incorrectly checked for SiLU, causing every case to fall through to ReLU; fixed both call sites and the activation mapping.
+- **NVIDIA Megatron-LM** : Fixing a few issues here and there: rotary base and RoPE scaling args were parsed but never passed to the VLM path, and both `TEActivationOp` ReGLU and ReLU branches incorrectly checked for SiLU, causing every case to fall through to ReLU; fixed both call sites and the activation mapping.
 - **Unsloth** · [$300 bounty](https://github.com/unslothai/unsloth/discussions/1849): Windows compatibility fix.
 - **Kaggle** · Notebooks Expert.
 
