@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://adityaghai07.github.io" target="_blank"><img src="https://img.shields.io/badge/Portfolio-%232E3440?style=for-the-badge" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/aditya-ghai/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-%232E3440?style=for-the-badge&logo=linkedin&logoColor=88C0D0" alt="LinkedIn"/></a>
-  <a href="https://x.com/aditya_ghai07" target="_blank"><img src="https://img.shields.io/badge/X-%232E3440?style=for-the-badge&logo=x&logoColor=88C0D0" alt="X"/></a>
+  <a href="https://x.com/aditya_ghai07" target="_blank"><img src="https://img.shields.io/badge/-%232E3440?style=for-the-badge&logo=x&logoColor=88C0D0" alt="X"/></a>
   <a href="https://medium.com/@adityaghailbdrp1" target="_blank"><img src="https://img.shields.io/badge/Medium-%232E3440?style=for-the-badge&logo=medium&logoColor=88C0D0" alt="Medium"/></a>
   <a href="https://www.youtube.com/@adityaghai220" target="_blank"><img src="https://img.shields.io/badge/YouTube-%232E3440?style=for-the-badge&logo=youtube&logoColor=88C0D0" alt="YouTube"/></a>
 </p>
